@@ -31,3 +31,7 @@ SourRestorer uses Github accounts to grant access in order to be able to compile
 3.) Restart computer or if using Chocolatey type `refreshenv`
 
 Note: you can just directly put your token as the password, but we highly discourage that.
+
+# Using the API
+
+coming soon
