@@ -2,5 +2,9 @@
 
 ### Welcome to the SourRestorer wiki!
 * [Commands and Permissions](https://github.com/Sitrica/SourRestorer/wiki/Commands-and-Permissions)
+* [Developer API](https://github.com/Sitrica/SourRestorer/wiki/Developer-API)
 
-© 2020 Sitrica
+
+
+
+_© 2020 Sitrica_
